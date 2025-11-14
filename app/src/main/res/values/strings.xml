@@ -1,0 +1,46 @@
+<resources>
+    <!-- Écran de chargement -->
+    <string name="app_name">ArtSpace</string>
+    <string name="welcome_title">Welcome to ArtSpace</string>
+    <string name="welcome_subtitle">The World\'s Premier Digital Art Museum</string>
+    <string name="loading_message">Preparing your artistic journey…</string>
+
+    <!-- Fonctionnalités -->
+    <string name="feature1">🎨 Discover Masterpieces</string>
+    <string name="feature2">🖼️ Curated Collections</string>
+    <string name="feature3">🌟 Digital Art Experience</string>
+    <string name="feature4">📱 Interactive Gallery</string>
+
+    <!-- Œuvres d\'art -->
+    <string name="artwork1_title">Figurative Art with Symbolic Elements</string>
+    <string name="artwork1_artist">Giorgio de Chirico</string>
+    <string name="artwork1_year">1880</string>
+
+    <string name="artwork2_title">The Vitruvian Man</string>
+    <string name="artwork2_artist">Léonardo de Vinci</string>
+    <string name="artwork2_year">1490</string>
+
+    <string name="artwork3_title">La Joconde ou Portrait de Mona Lisa</string>
+    <string name="artwork3_artist">Leonardo da Vinci</string>
+    <string name="artwork3_year">1503</string>
+
+    <string name="artwork4_title">CRISTIANO RONALDO</string>
+    <string name="artwork4_artist">The Football Legend</string>
+    <string name="artwork4_year">1985</string>
+
+    <string name="artwork5_title">MARIE PAULE ADJE</string>
+    <string name="artwork5_artist">BUSINESS WOMAN</string>
+    <string name="artwork5_year">1994</string>
+
+    <string name="artwork6_title">Christ the Redeemer Statue</string>
+    <string name="artwork6_artist">We visited Christ the Redeemer in Rio de Janeiro.</string>
+    <string name="artwork6_year">From 1926 to 1931</string>
+
+    <string name="artwork7_title">The African Renaissance Monument</string>
+    <string name="artwork7_artist">Pierre Goudiaby Atepa and Pascal Martin S. K.</string>
+    <string name="artwork7_year">2010</string>
+
+    <!-- Contrôles -->
+    <string name="button_previous">Précédent</string>
+    <string name="button_next">Suivant</string>
+</resources>
